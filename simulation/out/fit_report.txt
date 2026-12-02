@@ -1,0 +1,35 @@
+log: 18400 samples, 184 s, 100 Hz
+static poses detected: 20
+
+ACCELEROMETER (multi-position, ||a|| = g)
+  |a| error at poses: rms   39.06 mg  ->    0.50 mg
+  bias b [m/s^2]: [ 0.0704 -0.7369 -0.0322]  (= [  7.2 -75.1  -3.3] mg)
+  scale (diag M): [1.00056 0.9971  1.00272]  skew terms: [ 0.01896 -0.0083   0.00475]
+
+GYROSCOPE (gravity-rotation fit)
+  bias at power-on [deg/s]: [ 0.152 -0.19  -2.526]  (re-measured at every startup)
+  rotation-prediction error over 18 moves: rms 2.07 deg  ->  0.08 deg
+  scale (diag M): [0.99357 1.01344 1.00493]
+  M =
+[[ 0.99357  0.02598  0.00396]
+ [ 0.01179  1.01344  0.01317]
+ [ 0.02138 -0.01349  1.00493]]
+
+MAGNETOMETER (ellipsoid fit -> sphere of radius 52.3 uT)
+  5520 unique samples. Field-magnitude spread: before   7.7 %  ->  after 1.15 %
+  hard iron b [uT]: [-72.17  15.95  56.15]
+  soft iron M =
+[[ 1.0457  0.0023 -0.0059]
+ [ 0.0023  0.9171 -0.0009]
+ [-0.0059 -0.0009  1.0678]]
+
+STATIC NOISE (first still interval, calibrated, 1-sigma) -> use in report / R tuning
+  accel [mg]   : [2.38 2.61 2.57]
+  gyro [deg/s] : [0.219 0.229 0.226]
+  mag [uT]     : [0.627 0.512 0.645]
+
+wrote /home/atomic/Documents/Projects/Controls Class Project/simulation/out/cal.json
+patched calibration block in /home/atomic/Documents/Projects/Controls Class Project/simulation/out/fw_cal.ino  ->  re-flash the ESP32
+board tilt on the level platform: roll +0.649 deg, pitch -0.426 deg
+updated /home/atomic/Documents/Projects/Controls Class Project/simulation/out/cal_lvl.json
+patched calibration block in /home/atomic/Documents/Projects/Controls Class Project/simulation/out/fw_lvl.ino  ->  re-flash the ESP32
